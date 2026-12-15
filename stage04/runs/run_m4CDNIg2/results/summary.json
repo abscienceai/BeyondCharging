@@ -1,0 +1,33 @@
+{
+  "stage": "STAGE_04",
+  "created_utc": "2026-12-13T21:13:38.278661+00:00",
+  "analytical_tests_passed": 15,
+  "randomized_checks_passed": 2000,
+  "resolution_checks_seconds": [
+    900,
+    60,
+    10
+  ],
+  "max_resolution_error_kwh": 6.536993168992922e-13,
+  "max_random_energy_balance_error_kwh": 2.842170943040401e-14,
+  "epfl_sessions": 1878,
+  "source_measurement_rows": 61816,
+  "reconstructed_ac_intervals": 59938,
+  "reconstructed_ac_energy_kwh": 69555.236675,
+  "stage03c_ac_energy_regression": "PASS",
+  "pilot_period_count": 2,
+  "pilot_days_per_period": 7,
+  "pilot_scenario_runs": 12,
+  "simulation_steps": 120960,
+  "max_step_energy_balance_error_kwh": 1.4210854715202004e-14,
+  "max_full_horizon_balance_error_kwh": 2.5011104298755527e-12,
+  "same_demand_across_policies": "PASS",
+  "no_storage_analytical_baseline": "PASS",
+  "storage_parameters": "ILLUSTRATIVE",
+  "missing_interval_treatment": "Recorded-load-only replay; unobserved site demand remains unknown",
+  "real_battery_telemetry_used": false,
+  "actual_emergency_measurements_used": false,
+  "vehicle_energy_prediction_performed": false,
+  "external_hardware_validation": false,
+  "status": "DYNAMIC_STORAGE_MODEL_COMPLETE"
+}

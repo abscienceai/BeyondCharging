@@ -1,0 +1,29 @@
+Fig01_CCR_Architecture
+Conceptual ac-coupled CCR station. Island-capable storage conversion and modular charging are coordinated by a supervisory controller. Dashed links represent supervisory communication. Protection and switching are schematic; no hardware implementation is claimed.
+
+Fig02_Observed_Energy
+Vehicle-delivered energy over the first 15 observed minutes of 1,620 EPFL sessions. The median is 17.50 kWh; 644 sessions (39.75%) reach 20 kWh. A further 258 sessions lack sufficient observation and are not classified as failures. The 172.5-kW station rating gives an ideal 43.125-kWh reference, not a guaranteed per-connector allocation.
+
+Fig03_Conversion_Model
+Observed and affine-loss-model predictions for 822 chronologically held-out EPFL 15-minute blocks within the training power support. This aggregate ac-to-vehicle relationship is not component-level inverter validation. Model comparison used these held-out results; no untouched final measured test set is claimed.
+
+Fig04_Power_Energy_Feasibility
+Necessary energy and power conditions for the selected 20-kWh vehicle service in 15 min, using 23.587 kWh equivalent ac demand, 95% discharge efficiency and 2-kW auxiliary load. Assumes an available compatible charging connection and constant power; additional uncertainties are excluded.
+
+Fig05_Reserve_Tradeoff
+Normal service and conditional reference readiness under fixed reserve targets for two EPFL recorded-load replay weeks. A 60-kW grid connection and identical 100-kWh storage hardware are used. Restricted recharge prohibits charging during minutes without recorded intervals. Readiness is conditional on 179 eligible reference sessions, not a disaster probability.
+
+Fig06_Outage_Continuity
+Critical service completion over 55 fixed outage starts per condition in the April 2022 replay week. A 60-kW pre-outage grid connection, restricted recharge, 100-kWh battery and 120-kW inverter are assumed. The 15-min case contains one request; longer outages contain repeated requests every 30 min. These are synthetic services, not actual emergency observations.
+
+Fig07_CCR_Control
+Conceptual service-aware admission and reserve allocation. Decisions use current availability and committed service energy. Future-service buffers are optional and may reduce routine service. Completion is not guaranteed under unexpected power derating outside the assumed envelope.
+
+Fig08_CCR_Network
+Illustrative four-station CCR network with 400 kWh total nominal storage, 480 kW total inverter capacity and eight charging connections. Dashed links represent synthetic vehicle travel paths, not electrical interconnections. Station loads are staggered segments of a shared empirical source; the network is not a validated city digital twin.
+
+Fig09_Hardware_Matrix
+Joint battery-inverter sensitivity for hotspot demand, phased power derating and a 30-min total service deadline. Each cell represents 64 starting cases and 1,536 synthetic requests. Battery capacity and inverter power are per site. Initial SOC fractions are preserved across battery sizes; normal operation is not resimulated for the resized hardware.
+
+Fig10_Fresh_Network_Validation
+Network coordination under four new synthetic arrival seeds with hotspot demand and a 30-min total deadline. Each policy and fault group contains 256 branches and 6,144 requests. Network admission improves critical completion at the cost of routine energy and increased auxiliary energy shortfalls. Empirical demand profiles and pre-outage states are reused.

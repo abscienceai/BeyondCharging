@@ -1,0 +1,23 @@
+{
+  "stage": "STAGE_07B",
+  "created_utc": "2026-12-13T23:32:58.140339+00:00",
+  "normal_runs": 56,
+  "primary_normal_steps": 564480,
+  "normal_regression_checks": 32,
+  "normal_max_regression_error": 0.0,
+  "prefix_causality_checks": 11520,
+  "outage_regression_checks": 17600,
+  "outage_max_regression_error_kwh": 5.684341886080802e-14,
+  "integrated_branches": 61600,
+  "outage_recovery_steps": 13490400,
+  "aggregate_cases": 1120,
+  "paired_fixed_r30_comparisons": 52800,
+  "pareto_non_dominated_rows": 231,
+  "admitted_but_incomplete": 0,
+  "max_normal_balance_error_kwh": 2.6361135496699717e-12,
+  "max_outage_balance_error_kwh": 3.446132268436486e-13,
+  "actual_emergency_validation": false,
+  "external_hardware_validation": false,
+  "final_policy_selected": false,
+  "status": "INTEGRATED_CCR_EVALUATION_COMPLETE"
+}

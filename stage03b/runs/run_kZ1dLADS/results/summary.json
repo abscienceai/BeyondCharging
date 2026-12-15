@@ -1,0 +1,109 @@
+{
+  "stage": "STAGE_03B",
+  "created_utc": "2026-12-13T20:15:53.582823+00:00",
+  "epfl": {
+    "documented_sessions": 1878,
+    "documented_measurements": 64277,
+    "metadata_valid_key_rows": 1878,
+    "metadata_unique_keys": 1878,
+    "metadata_duplicate_keys": 0,
+    "metadata_quality_issues": {},
+    "measurement_counts": {
+      "all_data_rows": 1293360,
+      "rows_without_session_id": 1231544,
+      "session_tagged_rows": 61816,
+      "positive_ac_power_rows": 61349,
+      "finite_nonnegative_ac_power_rows": 61816
+    },
+    "sheet_counts": {
+      "xl/worksheets/sheet1.xml": 646680,
+      "xl/worksheets/sheet2.xml": 646680
+    },
+    "unique_measurement_session_keys": 1878,
+    "matched_session_keys": 1129,
+    "unmatched_session_keys": 749,
+    "metadata_without_measurements": 749,
+    "strict_ac_profile_candidates": 1129,
+    "strict_candidates_by_ccs": {
+      "CCS1": 1129
+    },
+    "strict_candidates_with_15min_span": 973,
+    "measurement_field_issues": {
+      "ac_power_above_nameplate": 39,
+      "unmatched_metadata": 25632
+    },
+    "session_quality_issues": {
+      "metadata_unmatched": 749
+    },
+    "profile_span_min_distribution": {
+      "count": 1129,
+      "min": 4.0,
+      "p05": 9.0,
+      "p25": 19.0,
+      "median": 29.0,
+      "p75": 40.0,
+      "p95": 59.0,
+      "max": 140.0
+    },
+    "strict_candidate_max_ac_kw_distribution": {
+      "count": 1129,
+      "min": 17.286,
+      "p05": 46.6938,
+      "p25": 71.169,
+      "median": 101.028,
+      "p75": 148.149,
+      "p95": 163.347,
+      "max": 174.408
+    }
+  },
+  "dortmund": {
+    "metadata_rows": 142,
+    "unique_metadata_names": 142,
+    "archive_csv_files": 128,
+    "unique_matched_metadata": 118,
+    "metadata_without_unique_match": 24,
+    "match_status_counts": {
+      "UNIQUE_MATCH": 118,
+      "UNMATCHED": 10
+    },
+    "total_scanned_data_rows": 1425009,
+    "strict_dc_schema_candidates": 65,
+    "strict_dc_by_vehicle": {
+      "Fiat_500e": 5,
+      "Honda_e": 13,
+      "Mitsubishi_EC": 15,
+      "Nissan_Leaf": 18,
+      "OpelCorsa_e": 6,
+      "TeslaModel_Y": 5,
+      "VW_ID4": 3
+    },
+    "strict_dc_by_experiment_type": {
+      "charging": 10,
+      "ts_unidir_arbitrary_1": 19,
+      "discharging": 8,
+      "ts_bidir_arbitrary_1": 28
+    },
+    "strict_dc_paired_power_rows": 648674,
+    "files_with_multiple_active_outputs": 0,
+    "epoch_class_by_file": {
+      "unix_milliseconds": 128
+    },
+    "file_quality_issues": {
+      "no_output_power_channel": 27,
+      "power_units_not_verified": 29,
+      "no_paired_power": 29,
+      "grid_channel_not_unique": 2,
+      "backwards_epochs": 8,
+      "UNMATCHED": 10,
+      "duplicate_epochs": 1
+    }
+  },
+  "quality_audit_status": "PASS",
+  "epfl_analysis_ready": true,
+  "dortmund_schema_candidates_available": true,
+  "energy_window_validation": "NOT_STARTED",
+  "connector_identity_validation": "NOT_STARTED",
+  "converter_calibration": "NOT_STARTED",
+  "empirical_simulation": "NOT_STARTED",
+  "status": "QUALITY_AUDIT_COMPLETE"
+}

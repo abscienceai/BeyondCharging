@@ -1,0 +1,88 @@
+{
+  "stage": "STAGE_03C",
+  "created_utc": "2026-12-13T20:53:49.937496+00:00",
+  "epfl": {
+    "verified_sessions": 1878,
+    "verified_ccs1_sessions": 1129,
+    "verified_ccs2_sessions": 749,
+    "verified_ccs2_id_offset": 1129,
+    "metadata_assignment_collisions": 0,
+    "measurement_rows": 61816,
+    "published_preprocessed_measurements": 61816,
+    "published_preprocessed_count_matches": true,
+    "within_session_intervals": 59938,
+    "empirical_windows": 7576,
+    "efficiency_by_connector": [
+      {
+        "ccs": "CCS1",
+        "sessions": 1129,
+        "ac_energy_kwh": 42136.02852500001,
+        "measured_vehicle_energy_kwh": 36142.10504999999,
+        "energy_weighted_efficiency": 0.8577482576118031,
+        "scope": "observed_within_session_intervals"
+      },
+      {
+        "ccs": "CCS2",
+        "sessions": 749,
+        "ac_energy_kwh": 27419.20814999999,
+        "measured_vehicle_energy_kwh": 23738.53855,
+        "energy_weighted_efficiency": 0.8657630964444905,
+        "scope": "observed_within_session_intervals"
+      },
+      {
+        "ccs": "ALL",
+        "sessions": 1878,
+        "ac_energy_kwh": 69555.236675,
+        "measured_vehicle_energy_kwh": 59880.643599999996,
+        "energy_weighted_efficiency": 0.8609077685954118,
+        "scope": "observed_within_session_intervals"
+      }
+    ],
+    "source_paper_ccs1_efficiency_approx": 0.86,
+    "absolute_difference_from_published_approx": 0.00225174238819692,
+    "intervals_counter_above_ac": 6184,
+    "simultaneous_operation": {
+      "simultaneous_positive_timestamps": 6813,
+      "single_positive_timestamp_count": 47723,
+      "simultaneous_combined_ac_kw": {
+        "n": 6813,
+        "minimum": 9.332999999999998,
+        "p05": 55.0206,
+        "p25": 91.641,
+        "median": 115.971,
+        "mean": 113.93275825627477,
+        "p75": 138.264,
+        "p95": 163.6248,
+        "maximum": 252.513
+      },
+      "above_station_reference_count": 72,
+      "note": "AC measurements are retained without clipping. Reference comparison is diagnostic, not a verified physical nameplate violation."
+    }
+  },
+  "dortmund": {
+    "verified_file_identities": 127,
+    "recovered_casefold_identities": 9,
+    "unresolved_files": 1,
+    "metadata_without_verified_merged_file": 15,
+    "strict_unidirectional_dc_candidates": 33,
+    "unidirectional_candidates_by_vehicle": {
+      "Fiat_500e": 5,
+      "Honda_e": 4,
+      "Hyundai_IONIQ5": 4,
+      "Mitsubishi_EC": 5,
+      "Nissan_Leaf": 1,
+      "OpelCorsa_e": 6,
+      "TeslaModel_Y": 5,
+      "VW_ID4": 3
+    }
+  },
+  "analytical_window_tests": 5,
+  "analytical_window_test_status": "PASS",
+  "station_reference_kw": 172.5,
+  "source_doi": "10.1016/j.treng.2025.100350",
+  "empirical_counter_boundary": "vehicle_delivered_energy_as_documented",
+  "actual_battery_stored_energy_claimed": false,
+  "converter_component_calibration": "NOT_STARTED",
+  "causal_emergency_performance_claimed": false,
+  "status": "EMPIRICAL_ENERGY_BENCHMARK_COMPLETE"
+}

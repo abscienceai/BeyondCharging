@@ -1,0 +1,15 @@
+{
+  "stage": "STAGE_01",
+  "model": "quasi_static_energy_balance",
+  "data_type": "illustrative_synthetic",
+  "scenario_count": 13,
+  "analytical_tests_passed": 13,
+  "simulation_steps": 195,
+  "max_energy_balance_error_kwh": 4.440892098500626e-16,
+  "max_total_balance_error_kwh": 1.0658141036401503e-14,
+  "max_analytical_error_kwh": 7.105427357601002e-15,
+  "battery_floor_violations": 0,
+  "converter_limit_violations": 0,
+  "vehicle_limit_violations": 0,
+  "status": "PASS"
+}

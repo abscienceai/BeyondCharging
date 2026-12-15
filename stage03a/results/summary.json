@@ -1,0 +1,22 @@
+{
+  "stage": "STAGE_03A",
+  "epfl_download_status": "PASS",
+  "epfl_commit": "680bc3bb751f86a47db32a5641f09dcfa079caae",
+  "epfl_measurement_nonempty_rows": [
+    646681,
+    646681
+  ],
+  "epfl_session_nonempty_rows": [
+    1879
+  ],
+  "dortmund_download_status": "PASS",
+  "dortmund_metadata_rows": 142,
+  "dortmund_parameter_rows": 883,
+  "dortmund_csv_archive_members": 128,
+  "dortmund_archive_crc": "PASS",
+  "total_primary_data_bytes": 231595204,
+  "measurement_quality_status": "NOT_YET_VALIDATED",
+  "converter_calibration_status": "NOT_STARTED",
+  "simulation_status": "NOT_STARTED",
+  "status": "ACQUISITION_AND_STRUCTURAL_AUDIT_PASS"
+}

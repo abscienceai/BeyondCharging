@@ -1,0 +1,83 @@
+{
+  "stage": "STAGE_03B2",
+  "created_utc": "2026-12-13T20:50:54.186154+00:00",
+  "epfl": {
+    "metadata_rows": 1878,
+    "measurement_profiles": 1878,
+    "metadata_by_connector": {
+      "CCS1": 1129,
+      "CCS2": 749
+    },
+    "measurement_profiles_by_connector": {
+      "CCS1": 1129,
+      "CCS2": 749
+    },
+    "documented_measurements": 64277,
+    "observed_session_tagged_rows": 61816,
+    "documented_minus_observed_rows": 2461,
+    "metadata_session_ids_shared_between_connectors": 0,
+    "identity_status_counts": {
+      "EXACT_KEY_VERIFIED": 1129,
+      "SAME_CONNECTOR_FINGERPRINT_CANDIDATE": 749
+    },
+    "identity_status_by_connector": {
+      "CCS1": {
+        "EXACT_KEY_VERIFIED": 1129
+      },
+      "CCS2": {
+        "SAME_CONNECTOR_FINGERPRINT_CANDIDATE": 749
+      }
+    },
+    "approved_exact_matches": 1129,
+    "same_connector_recovery_candidates": 749,
+    "cross_connector_candidates": 0,
+    "assignment_collisions": 0,
+    "energy_diagnostic_profiles": 1878,
+    "counter_to_ac_ratio_distribution": {
+      "count": 1878,
+      "minimum": 0.4799130766082944,
+      "p05": 0.8096346830733879,
+      "p25": 0.8481185765144159,
+      "median": 0.8612285449835546,
+      "p75": 0.8717222041470766,
+      "p95": 0.8843397509993202,
+      "maximum": 0.9426297709990523
+    },
+    "counter_to_ac_ratio_above_one": 0,
+    "simultaneous_positive_power_timestamps": 6813,
+    "simultaneous_combined_ac_kw": {
+      "count": 6813,
+      "minimum": 9.332999999999998,
+      "p05": 55.0206,
+      "p25": 91.641,
+      "median": 115.971,
+      "p75": 138.264,
+      "p95": 163.6248,
+      "maximum": 252.513
+    },
+    "combined_ac_above_172_5_kw": 72,
+    "identity_recovery_automatically_applied": false
+  },
+  "dortmund": {
+    "metadata_rows": 142,
+    "archive_files": 128,
+    "existing_unique_matches": 118,
+    "filename_review_count": 10,
+    "unique_normalized_name_candidates": 9,
+    "unique_timestamp_candidates": 9,
+    "strict_dc_schema_candidates": 65,
+    "unidirectional_dc_schema_candidates": 29,
+    "unidirectional_dc_by_vehicle": {
+      "Fiat_500e": 5,
+      "Honda_e": 4,
+      "Mitsubishi_EC": 5,
+      "Nissan_Leaf": 1,
+      "OpelCorsa_e": 6,
+      "TeslaModel_Y": 5,
+      "VW_ID4": 3
+    }
+  },
+  "energy_counter_boundary_status": "NOT_VERIFIED",
+  "converter_calibration_status": "NOT_STARTED",
+  "status": "IDENTITY_DIAGNOSTICS_COMPLETE"
+}

@@ -1,0 +1,84 @@
+{
+  "battery": {
+    "capacity_kwh": 100.0,
+    "physical_floor_kwh": 20.0,
+    "protected_floor_kwh": 50.0,
+    "initial_kwh": 80.0,
+    "charge_ac_kw": 60.0,
+    "discharge_ac_kw": 120.0,
+    "eta_charge": 0.95,
+    "eta_discharge": 0.95,
+    "island_capable": true,
+    "grid_charging_allowed": true
+  },
+  "grid_limits_kw": [
+    60,
+    120
+  ],
+  "replay_periods": [
+    {
+      "period": "EARLY_7D",
+      "start_local": "2022-04-13T00:00:00",
+      "end_local_exclusive": "2022-04-20T00:00:00",
+      "total_minutes": 10080,
+      "minutes_with_recorded_intervals": 1256,
+      "minutes_without_recorded_intervals": 8824,
+      "simultaneous_observed_connector_minutes": 153,
+      "recorded_ac_energy_kwh": 1691.512775,
+      "peak_recorded_ac_kw": 183.01049999999998
+    },
+    {
+      "period": "LATE_7D",
+      "start_local": "2023-04-06T00:00:00",
+      "end_local_exclusive": "2023-04-13T00:00:00",
+      "total_minutes": 10080,
+      "minutes_with_recorded_intervals": 1396,
+      "minutes_without_recorded_intervals": 8684,
+      "simultaneous_observed_connector_minutes": 140,
+      "recorded_ac_energy_kwh": 1555.628675,
+      "peak_recorded_ac_kw": 209.16899999999998
+    }
+  ],
+  "step_seconds": 60,
+  "policy_configs": {
+    "NO_BESS": {
+      "capacity_kwh": 0.0,
+      "physical_floor_kwh": 0.0,
+      "protected_floor_kwh": 0.0,
+      "initial_kwh": 0.0,
+      "charge_ac_kw": 0.0,
+      "discharge_ac_kw": 0.0,
+      "eta_charge": 0.95,
+      "eta_discharge": 0.95,
+      "island_capable": false,
+      "grid_charging_allowed": true
+    },
+    "BESS_PHYSICAL_FLOOR": {
+      "capacity_kwh": 100.0,
+      "physical_floor_kwh": 20.0,
+      "protected_floor_kwh": 20.0,
+      "initial_kwh": 80.0,
+      "charge_ac_kw": 60.0,
+      "discharge_ac_kw": 120.0,
+      "eta_charge": 0.95,
+      "eta_discharge": 0.95,
+      "island_capable": true,
+      "grid_charging_allowed": true
+    },
+    "BESS_PROTECTED_RESERVE": {
+      "capacity_kwh": 100.0,
+      "physical_floor_kwh": 20.0,
+      "protected_floor_kwh": 50.0,
+      "initial_kwh": 80.0,
+      "charge_ac_kw": 60.0,
+      "discharge_ac_kw": 120.0,
+      "eta_charge": 0.95,
+      "eta_discharge": 0.95,
+      "island_capable": true,
+      "grid_charging_allowed": true
+    }
+  },
+  "unknown_demand_convention": "No additional load beyond observed within-session AC intervals",
+  "pv_used_in_empirical_pilot": false,
+  "outage_used_in_empirical_pilot": false
+}

@@ -1,0 +1,47 @@
+{
+  "status": "INTEGRATED_VERIFICATION_COMPLETE",
+  "audits": {
+    "empirical_partitions": 4,
+    "reference_quantiles": 10,
+    "frozen_regressions": 9216,
+    "network_energy_ledgers": 26112,
+    "mobility_base_regressions": 1536,
+    "reconstructed_network_groups": 102,
+    "policy_uncertainty_records": 1620,
+    "mobility_uncertainty_records": 216,
+    "target_distribution_groups": 288,
+    "offline_bound_records": 3072,
+    "hardware_reconstructions": 64800,
+    "hardware_group_reconstructions": 1350,
+    "hardware_design_anchors": 8,
+    "inverter_sizing_records": 180,
+    "modular_sizing_records": 45
+  },
+  "publication_claim_records": 194,
+  "bootstrap_resamples": 10000,
+  "policy_contrasts": 15,
+  "conditional_day_blocks": 12,
+  "offline_optimal_cases": 3001,
+  "offline_nonoptimal_cases": 71,
+  "network_max_energy_error_kwh": 1.0302869668521453e-12,
+  "hardware_max_reconstruction_error": 1.7053025658242404e-13,
+  "hardware_failure_classification": {
+    "NONE": 23868,
+    "POWER_ONLY": 19872,
+    "POWER_AND_ENERGY": 15552,
+    "ENERGY_ONLY": 5508
+  },
+  "physical_constraint_violations": 0,
+  "hardware_reconstruction_scope": "Separate calculation of the same prescribed operating envelopes and aggregate energy ledgers",
+  "offline_scope": "Consistency of stored incumbents, reported bounds, counts and online comparisons; not an independent solver certificate or exact operational optimum",
+  "statistical_scope": "Conditional paired block bootstrap; reused observed traces; no population or independent city inference",
+  "mobility_scope": "Sensitivity of NETWORK_ADMIT only; not matched superiority under altered conditions",
+  "hardware_field_validation": false,
+  "raw_to_result_reproduction_tested": false,
+  "original_files_modified": false,
+  "source_manifest_sha256": {
+    "stage14a": "7bc6a5a3bf3b199e69464d13d441d548de64a24a88738fc8612d5f77f979ab81",
+    "stage14b": "137084a7a78302385e2fdbefbbe98f1cf660b2d656f109635962520b0167080e",
+    "stage14c": "56fc20b4418178b2692e5d1ae56aa89e79908fc8709bbab1349956e09744c9e7"
+  }
+}

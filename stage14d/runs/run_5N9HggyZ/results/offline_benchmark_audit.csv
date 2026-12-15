@@ -1,0 +1,13 @@
+pattern,fault,deadline_min,branches,jobs,optimal_cases,nonoptimal_cases,offline_feasible,offline_upper,solver_bound_gap,network_admit_completed,best_fixed_policy,best_fixed_completed,per_case_hindsight_best,network_fraction_of_upper_pct,best_fixed_fraction_of_upper_pct,scope
+BALANCED,ACCESS_LOSS,20,256,6144,256,0,2959,2959,0,2094,NETWORK_SMALL_FIRST,2152,2205,70.76715106454884,72.72727272727273,Relaxed offline comparison; not a deployable real-time optimum
+BALANCED,ACCESS_LOSS,30,256,6144,256,0,2963,2963,0,2110,NETWORK_SMALL_FIRST,2184,2235,71.21160985487681,73.70907863651705,Relaxed offline comparison; not a deployable real-time optimum
+BALANCED,NOMINAL,20,256,6144,256,0,3631,3631,0,2731,NETWORK_SMALL_FIRST,2753,2839,75.21343982374002,75.81933351693748,Relaxed offline comparison; not a deployable real-time optimum
+BALANCED,NOMINAL,30,256,6144,219,37,3633,3707,74,2744,NETWORK_SMALL_FIRST,2769,2853,74.0221203129215,74.69652009711356,Relaxed offline comparison; not a deployable real-time optimum
+BALANCED,PHASED_DERATE,20,256,6144,256,0,3204,3204,0,2356,NETWORK_POWER_MARGIN,2377,2463,73.5330836454432,74.18851435705368,Relaxed offline comparison; not a deployable real-time optimum
+BALANCED,PHASED_DERATE,30,256,6144,256,0,3319,3319,0,2383,NETWORK_HEADROOM,2416,2543,71.79873455860199,72.79300994275384,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,ACCESS_LOSS,20,256,6144,256,0,2888,2888,0,2006,NETWORK_SMALL_FIRST,2069,2105,69.45983379501385,71.64127423822714,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,ACCESS_LOSS,30,256,6144,256,0,2961,2961,0,2127,NETWORK_SMALL_FIRST,2173,2231,71.8338399189463,73.38736913204998,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,NOMINAL,20,256,6144,256,0,3595,3595,0,2645,NETWORK_SMALL_FIRST,2682,2768,73.57440890125174,74.60361613351877,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,NOMINAL,30,256,6144,222,34,3635,3703,68,2733,NETWORK_SMALL_FIRST,2779,2844,73.80502295436133,75.04725897920605,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,PHASED_DERATE,20,256,6144,256,0,3057,3057,0,2253,NETWORK_POWER_MARGIN,2320,2412,73.69970559371933,75.89139679424272,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,PHASED_DERATE,30,256,6144,256,0,3279,3279,0,2384,NETWORK_POWER_MARGIN,2448,2543,72.70509301616346,74.65690759377858,Relaxed offline comparison; not a deployable real-time optimum

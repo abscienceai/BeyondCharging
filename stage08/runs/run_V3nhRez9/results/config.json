@@ -1,0 +1,99 @@
+{
+  "stations": 4,
+  "capacity_per_station_kwh": 100.0,
+  "physical_floor_kwh": 20.0,
+  "normal_policy": "FIXED_R30",
+  "ports_per_station": 2,
+  "port_cap_ac_kw": 120,
+  "aux_kw_per_station": 2.0,
+  "eta_discharge": 0.95,
+  "travel_minutes": [
+    [
+      0,
+      4,
+      8,
+      4
+    ],
+    [
+      4,
+      0,
+      4,
+      8
+    ],
+    [
+      8,
+      4,
+      0,
+      4
+    ],
+    [
+      4,
+      8,
+      4,
+      0
+    ]
+  ],
+  "site_profile_offsets_min": [
+    0,
+    180,
+    360,
+    540
+  ],
+  "starts": [
+    0,
+    360,
+    720,
+    1080,
+    1440,
+    1800,
+    2160,
+    2520,
+    2880,
+    3240,
+    3600,
+    3960,
+    4320,
+    4680,
+    5040,
+    5400,
+    5760,
+    6120,
+    6480,
+    6840,
+    7200,
+    7560,
+    7920,
+    8280,
+    8640,
+    9000
+  ],
+  "deadline_minutes": [
+    15,
+    20,
+    30
+  ],
+  "service_minutes": 15,
+  "service_ac_requirements": {
+    "10": 11.459246260634478,
+    "15": 17.153033866979257,
+    "20": 23.587159586323544,
+    "25": 28.317757793915916
+  },
+  "policies": [
+    "LOCAL_ADMIT",
+    "NEAREST_ADMIT",
+    "NETWORK_ADMIT",
+    "LOCAL_GUARD",
+    "NETWORK_GUARD",
+    "NETWORK_ROBUST"
+  ],
+  "faults": [
+    "NOMINAL",
+    "PHASED_DERATE",
+    "ACCESS_LOSS"
+  ],
+  "synthetic": true,
+  "reservation": "Port and constant-rate capacity held at dispatch including travel; no queue or reroute after assignment",
+  "routine_scope": "Recorded demand only, optimistic port allocation",
+  "fault_schedule": "Nominal all 120; phased 80 at 5/35/65/95 min, 50 at 95/125/155/125 min; access loss site 0 inaccessible all outage"
+}

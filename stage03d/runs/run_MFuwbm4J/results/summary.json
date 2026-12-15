@@ -1,0 +1,215 @@
+{
+  "stage": "STAGE_03D",
+  "created_utc": "2026-12-13T20:57:35.546289+00:00",
+  "analytical_tests_passed": 6,
+  "epfl": {
+    "sessions": 1878,
+    "measurements": 61816,
+    "multiscale_summary": [
+      {
+        "ccs": "ALL",
+        "window_min": 1,
+        "blocks": 59938,
+        "unique_sessions": 1878,
+        "ac_kwh": 69555.236675,
+        "vehicle_kwh": 59880.6436,
+        "energy_weighted_ratio": 0.860907768595412,
+        "anomalous_blocks": 6184,
+        "anomalous_percent": 10.317327905502353
+      },
+      {
+        "ccs": "ALL",
+        "window_min": 5,
+        "blocks": 11241,
+        "unique_sessions": 1869,
+        "ac_kwh": 66080.506675,
+        "vehicle_kwh": 57390.44435,
+        "energy_weighted_ratio": 0.8684928012471236,
+        "anomalous_blocks": 15,
+        "anomalous_percent": 0.13344008540165467
+      },
+      {
+        "ccs": "ALL",
+        "window_min": 15,
+        "blocks": 3106,
+        "unique_sessions": 1620,
+        "ac_kwh": 55952.871875,
+        "vehicle_kwh": 48716.838533333335,
+        "energy_weighted_ratio": 0.8706762834652683,
+        "anomalous_blocks": 0,
+        "anomalous_percent": 0.0
+      },
+      {
+        "ccs": "CCS1",
+        "window_min": 1,
+        "blocks": 35055,
+        "unique_sessions": 1129,
+        "ac_kwh": 42136.028525,
+        "vehicle_kwh": 36142.10505,
+        "energy_weighted_ratio": 0.8577482576118034,
+        "anomalous_blocks": 2903,
+        "anomalous_percent": 8.281272286407075
+      },
+      {
+        "ccs": "CCS1",
+        "window_min": 5,
+        "blocks": 6563,
+        "unique_sessions": 1124,
+        "ac_kwh": 40022.1609,
+        "vehicle_kwh": 34637.226383333335,
+        "energy_weighted_ratio": 0.8654511801568748,
+        "anomalous_blocks": 8,
+        "anomalous_percent": 0.12189547463050435
+      },
+      {
+        "ccs": "CCS1",
+        "window_min": 15,
+        "blocks": 1797,
+        "unique_sessions": 973,
+        "ac_kwh": 33691.155125,
+        "vehicle_kwh": 29237.82245,
+        "energy_weighted_ratio": 0.8678189376862454,
+        "anomalous_blocks": 0,
+        "anomalous_percent": 0.0
+      },
+      {
+        "ccs": "CCS2",
+        "window_min": 1,
+        "blocks": 24883,
+        "unique_sessions": 749,
+        "ac_kwh": 27419.20815,
+        "vehicle_kwh": 23738.53855,
+        "energy_weighted_ratio": 0.8657630964444902,
+        "anomalous_blocks": 3281,
+        "anomalous_percent": 13.185709118675401
+      },
+      {
+        "ccs": "CCS2",
+        "window_min": 5,
+        "blocks": 4678,
+        "unique_sessions": 745,
+        "ac_kwh": 26058.345775,
+        "vehicle_kwh": 22753.217966666667,
+        "energy_weighted_ratio": 0.873164327587355,
+        "anomalous_blocks": 7,
+        "anomalous_percent": 0.1496365968362548
+      },
+      {
+        "ccs": "CCS2",
+        "window_min": 15,
+        "blocks": 1309,
+        "unique_sessions": 647,
+        "ac_kwh": 22261.71675,
+        "vehicle_kwh": 19479.016083333332,
+        "energy_weighted_ratio": 0.8750006256068877,
+        "anomalous_blocks": 0,
+        "anomalous_percent": 0.0
+      }
+    ],
+    "time_alignment_summary": [
+      {
+        "ac_offset_min": -1,
+        "intervals": 56182,
+        "energy_weighted_ratio": 0.8585545587625618,
+        "counter_above_ac_percent": 11.133459115019045
+      },
+      {
+        "ac_offset_min": 0,
+        "intervals": 56182,
+        "energy_weighted_ratio": 0.8668795283604322,
+        "counter_above_ac_percent": 9.830550710191876
+      },
+      {
+        "ac_offset_min": 1,
+        "intervals": 56182,
+        "energy_weighted_ratio": 0.8829925462928854,
+        "counter_above_ac_percent": 11.97714570503008
+      }
+    ],
+    "time_alignment_correction_applied": false
+  },
+  "dortmund": {
+    "input_candidate_experiments": 33,
+    "unique_active_channel_experiments": 32,
+    "static_sign_evidence_experiments": 11,
+    "verified_output_sign_by_channel": {
+      "Output_Power_ID2": 1,
+      "Output_Power_ID3": 1
+    },
+    "conflicting_sign_channels": [],
+    "window_summary": [
+      {
+        "window_seconds": 30,
+        "accepted_blocks": 5504,
+        "experiments": 32,
+        "vehicle_models": 8,
+        "ac_kwh": 386.2454436844595,
+        "dc_output_kwh": 355.64178674300865,
+        "energy_weighted_efficiency": 0.9207662965561032,
+        "above_one_blocks": 0,
+        "block_efficiency_distribution": {
+          "n": 5504,
+          "minimum": 0.7992381648705444,
+          "p05": 0.9096732044465937,
+          "p25": 0.9170810315179045,
+          "median": 0.92040006067208,
+          "mean": 0.919047106429202,
+          "p75": 0.9231917944828778,
+          "p95": 0.9261600356662936,
+          "maximum": 0.9314753904524696
+        },
+        "measured_ac_kw_distribution": {
+          "n": 5504,
+          "minimum": 1.0011781661325383,
+          "p05": 5.108426653206181,
+          "p25": 5.645244523794288,
+          "median": 10.021036836521422,
+          "mean": 8.574938203792508,
+          "p75": 10.18303169375768,
+          "p95": 10.824687001830322,
+          "maximum": 10.93291414650711
+        }
+      },
+      {
+        "window_seconds": 60,
+        "accepted_blocks": 2510,
+        "experiments": 29,
+        "vehicle_models": 8,
+        "ac_kwh": 365.80079138558085,
+        "dc_output_kwh": 336.87796397852276,
+        "energy_weighted_efficiency": 0.9209328462699489,
+        "above_one_blocks": 0,
+        "block_efficiency_distribution": {
+          "n": 2510,
+          "minimum": 0.8581237695754567,
+          "p05": 0.9100788631090543,
+          "p25": 0.9173776812439649,
+          "median": 0.9204806317986762,
+          "mean": 0.9198856236281516,
+          "p75": 0.9231991977759835,
+          "p95": 0.9259993349637269,
+          "maximum": 0.928242053056296
+        },
+        "measured_ac_kw_distribution": {
+          "n": 2510,
+          "minimum": 1.382825921216236,
+          "p05": 5.119977699579345,
+          "p25": 5.74115306058915,
+          "median": 10.031957031414954,
+          "mean": 8.823521853500829,
+          "p75": 10.186136333611097,
+          "p95": 10.825847121064452,
+          "maximum": 10.92629976482909
+        }
+      }
+    ],
+    "experiment_status_counts": {
+      "CHARACTERIZED": 61,
+      "NO_STABLE_WINDOWS": 3,
+      "no_unique_active_channel": 1
+    }
+  },
+  "converter_component_calibration": "NOT_STARTED",
+  "high_power_extrapolation_performed": false,
+  "status": "CHARACTERIZATION_COMPLETE"
+}

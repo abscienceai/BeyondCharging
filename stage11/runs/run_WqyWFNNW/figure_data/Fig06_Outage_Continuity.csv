@@ -1,0 +1,10 @@
+duration_min,policy,jobs,completed,completion_pct
+15,Unprotected / greedy,55.0,8.0,14.545454545454545
+15,30-kWh reserve / greedy,55.0,53.0,96.36363636363636
+15,30-kWh reserve / guard,55.0,55.0,100.0
+60,Unprotected / greedy,110.0,11.0,10.0
+60,30-kWh reserve / greedy,110.0,60.0,54.54545454545455
+60,30-kWh reserve / guard,110.0,63.0,57.27272727272727
+180,Unprotected / greedy,330.0,11.0,3.3333333333333335
+180,30-kWh reserve / greedy,330.0,60.0,18.181818181818183
+180,30-kWh reserve / guard,330.0,63.0,19.09090909090909

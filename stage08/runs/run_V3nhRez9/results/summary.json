@@ -1,0 +1,18 @@
+{
+  "stage": "STAGE_08",
+  "status": "NETWORK_PILOT_COMPLETE",
+  "targeted_tests": 10,
+  "bridge_checks": 4608,
+  "max_bridge_error": 0.0,
+  "base_scenarios": 3744,
+  "branches": 22464,
+  "paired_comparisons": 14976,
+  "station_minute_steps": 16174080,
+  "max_step_balance_error_kwh": 7.105427357601002e-15,
+  "max_site_balance_error_kwh": 3.339550858072471e-13,
+  "real_city_validation": false,
+  "travel_energy_modeled": false,
+  "independent_station_measurements": false,
+  "future_fault_schedule_used": false,
+  "deadline_15_network_local_equivalence": "PASS"
+}

@@ -1,0 +1,65 @@
+{
+  "capacities_kwh": [
+    75,
+    100,
+    150
+  ],
+  "inverter_powers_kw": [
+    80,
+    120,
+    160
+  ],
+  "starts": [
+    0,
+    1080,
+    2160,
+    3240,
+    4320,
+    5400,
+    6480,
+    7560
+  ],
+  "mobility": {
+    "BASE_20": [
+      1,
+      20
+    ],
+    "BASE_30": [
+      1,
+      30
+    ],
+    "SLOW_30": [
+      2,
+      30
+    ]
+  },
+  "faults": [
+    "NOMINAL",
+    "PHASED_DERATE",
+    "ACCESS_LOSS"
+  ],
+  "patterns": [
+    "BALANCED",
+    "HOTSPOT"
+  ],
+  "policies": [
+    "LOCAL_ADMIT",
+    "NETWORK_ADMIT",
+    "LOCAL_GUARD",
+    "NETWORK_GUARD"
+  ],
+  "distributions": [
+    "EQUAL",
+    "HOTSPOT_LOW",
+    "HOTSPOT_HIGH"
+  ],
+  "physical_soc_floor_fraction": 0.2,
+  "charger_port_cap_ac_kw": 120,
+  "ports_per_site": 2,
+  "eta_discharge": 0.95,
+  "aux_kw_per_site": 2,
+  "initial_state_rule": "Scale frozen Stage 08 initial energy by nominal capacity ratio; preserve SOC fraction",
+  "fault_rule": "Preserve Stage 08 fractional power derating",
+  "distribution_rule": "Preserve total initial energy and total hardware; redistribute energy within physical bounds",
+  "policy_scope": "Outage-only sensitivity"
+}

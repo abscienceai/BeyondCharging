@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    271828,
+    314159,
+    161803,
+    141421
+  ],
+  "patterns": [
+    "BALANCED",
+    "HOTSPOT"
+  ],
+  "faults": [
+    "NOMINAL",
+    "PHASED_DERATE",
+    "ACCESS_LOSS"
+  ],
+  "policies": [
+    "LOCAL_ADMIT",
+    "NEAREST_ADMIT",
+    "NETWORK_ADMIT"
+  ],
+  "deadlines": [
+    20,
+    30
+  ],
+  "capacity_kwh": 100,
+  "inverter_kw": 120,
+  "ports_per_site": 2,
+  "source_initial_states": "Frozen Stage 09 reference",
+  "arrival_rule": "12 sampled minutes; 2 requests per minute",
+  "upper_bound": "Relaxed accessible-site energy bound",
+  "inferential_statistics": false
+}

@@ -1,0 +1,5 @@
+distribution,mean_initial_network_kwh,completed_services,completion_pct,completed_vehicle_target_kwh,mean_routine_ac_kwh
+ORIGINAL,356.801,518,33.724,8480.0,28.552
+EQUAL,356.801,520,33.854,8465.0,28.634
+HOTSPOT_LOW,356.801,559,36.393,9105.0,31.414
+HOTSPOT_HIGH,356.801,498,32.422,8015.0,27.463

@@ -1,0 +1,27 @@
+{
+  "epfl_windows_min": [
+    1,
+    5,
+    15
+  ],
+  "epfl_alignment_offsets_min": [
+    -1,
+    0,
+    1
+  ],
+  "dortmund_windows_seconds": [
+    30,
+    60
+  ],
+  "minimum_window_coverage": 0.9,
+  "minimum_grid_kw": 1.0,
+  "minimum_output_kw": 0.1,
+  "stability_absolute_range_kw": 0.25,
+  "stability_relative_range": 0.05,
+  "minimum_sign_evidence_samples": 30,
+  "minimum_sign_agreement": 0.99,
+  "max_gap_multiplier": 2.5,
+  "absolute_max_gap_seconds": 3.0,
+  "ratio_above_one_retained": true,
+  "hardware_parameter_fitting_performed": false
+}

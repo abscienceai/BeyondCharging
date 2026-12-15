@@ -1,0 +1,115 @@
+{
+  "normal_policies": [
+    "FREE",
+    "FIXED_R30",
+    "SERVICE_2",
+    "CCR_ADAPTIVE"
+  ],
+  "outage_policies": [
+    "GREEDY",
+    "ADMIT_NOW",
+    "CCR_GUARD",
+    "CCR_ROBUST"
+  ],
+  "battery_capacity_kwh": 100,
+  "physical_floor_kwh": 20.0,
+  "discharge_efficiency": 0.95,
+  "shared_ports": [
+    1,
+    2
+  ],
+  "port_cap_ac_kw": 120.0,
+  "auxiliary_kw": 2.0,
+  "robust_design_power_kw": 80.0,
+  "nominal_inverter_kw": 120,
+  "fault_1_minute": 45,
+  "fault_2_minute": 90,
+  "outage_minutes": 180,
+  "service_minutes": 15,
+  "reference_requirements": {
+    "10": 11.459246260634478,
+    "15": 17.153033866979257,
+    "20": 23.587159586323544,
+    "25": 28.317757793915916
+  },
+  "synthetic_arrivals": {
+    "REGULAR": [
+      {
+        "arrival": 0,
+        "target": 10,
+        "q": 11.459246260634478
+      },
+      {
+        "arrival": 30,
+        "target": 15,
+        "q": 17.153033866979257
+      },
+      {
+        "arrival": 60,
+        "target": 20,
+        "q": 23.587159586323544
+      },
+      {
+        "arrival": 90,
+        "target": 25,
+        "q": 28.317757793915916
+      },
+      {
+        "arrival": 120,
+        "target": 10,
+        "q": 11.459246260634478
+      },
+      {
+        "arrival": 150,
+        "target": 15,
+        "q": 17.153033866979257
+      }
+    ],
+    "OVERLAPPING": [
+      {
+        "arrival": 0,
+        "target": 10,
+        "q": 11.459246260634478
+      },
+      {
+        "arrival": 8,
+        "target": 15,
+        "q": 17.153033866979257
+      },
+      {
+        "arrival": 30,
+        "target": 20,
+        "q": 23.587159586323544
+      },
+      {
+        "arrival": 38,
+        "target": 25,
+        "q": 28.317757793915916
+      },
+      {
+        "arrival": 60,
+        "target": 10,
+        "q": 11.459246260634478
+      },
+      {
+        "arrival": 90,
+        "target": 15,
+        "q": 17.153033866979257
+      },
+      {
+        "arrival": 120,
+        "target": 20,
+        "q": 23.587159586323544
+      },
+      {
+        "arrival": 150,
+        "target": 25,
+        "q": 28.317757793915916
+      }
+    ]
+  },
+  "outage_only": true,
+  "routine_dispatch": "Optimistic minute-level allocation to available shared ports",
+  "critical_requests": "Uniform AC equivalent requests anchored to empirical energy targets",
+  "robust_envelope_is_assumed": true
+}

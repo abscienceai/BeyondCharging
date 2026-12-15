@@ -1,0 +1,92 @@
+{
+  "stage": "14C",
+  "model": "AC-coupled deterministic service envelope",
+  "service_duration_min": 15,
+  "step_seconds": 30,
+  "storage_efficiency": 0.95,
+  "auxiliary_active_kw": 2.0,
+  "nominal_line_voltage_v": 400.0,
+  "targets_kwh": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "quantiles": [
+    "P50",
+    "P95"
+  ],
+  "inverter_kva": [
+    80,
+    120,
+    160
+  ],
+  "charger_module_architectures": [
+    [
+      3,
+      50
+    ],
+    [
+      6,
+      25
+    ],
+    [
+      4,
+      50
+    ]
+  ],
+  "voltage_pu": [
+    0.8,
+    0.9,
+    1.0
+  ],
+  "power_factors": [
+    0.9,
+    1.0
+  ],
+  "thermal_profiles": [
+    "NOMINAL",
+    "INVERTER_080",
+    "MODULES_080",
+    "BOTH_080",
+    "RAMP_BOTH_100_TO_080"
+  ],
+  "fault_profiles": [
+    "NO_LOSS",
+    "ONE_LOSS_AT_START",
+    "ONE_LOSS_AT_MIDPOINT"
+  ],
+  "usable_reserve_kwh": [
+    15,
+    25,
+    40,
+    60
+  ],
+  "overload_profiles": [
+    "CONTINUOUS_ONLY",
+    "FIRST_60S_120PCT"
+  ],
+  "constant_service_rate": true,
+  "allow_service_rate_catchup": false,
+  "auxiliary_instantaneous_priority": true,
+  "balanced_three_phase_equivalent": true,
+  "hardware_calibration": false,
+  "thermal_dynamics_calibration": false,
+  "electromagnetic_transient_model": false,
+  "grid_forming_stability_test": false,
+  "battery_voltage_soc_model": false,
+  "v2g_simulated": false,
+  "access_assumed_available": true,
+  "single_service_request": true,
+  "overload_assumption": "Illustrative 120 percent current allowance during the first 60 seconds only.",
+  "power_factor_assumption": "Prescribed aggregate AC power factor.",
+  "charger_efficiency_assumption": "Service-specific constant equivalent ratio derived from measured-energy reference requirements.",
+  "thermal_assumption": "Prescribed current and module derating envelopes, not measured thermal states.",
+  "input_sha256": {
+    "stage14a_summary": "718079b36c7e07e606cfd0a43291e825f3fbdb9af9ee8b2ca6389fe8962a4144",
+    "stage14b_summary": "299da7af0dc617492695bc71f15e5103cc7f3721ced2f7ee1d08cef853270a5d",
+    "reference_quantiles": "3dc096fd8362577d7e9d5010e0495f09e491f53dbd1ecddfea30ec1c14d2320c"
+  },
+  "scope": "Deterministic engineering sensitivity under illustrative operating constraints. Configuration fractions are not empirical service probabilities."
+}

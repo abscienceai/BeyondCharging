@@ -1,0 +1,11 @@
+figure,width_px,height_px,dpi,source,source_rows,pdf_bytes,png_bytes,tiff_bytes,status
+Fig01_CCR_Architecture,4260,2280,600,Conceptual architecture; Stages 02 and 04,0,25363,261304,493450,EXPORT_PASS
+Fig02_Observed_Energy,4260,2100,600,stage03c/runs/run_6pkjTYqP/results/energy_windows.csv,1620,15783,183000,515064,EXPORT_PASS
+Fig03_Conversion_Model,4260,2220,600,stage03e/runs/run_07X3p9mj/results/test_predictions.csv,822,33251,656505,766924,EXPORT_PASS
+Fig04_Power_Energy_Feasibility,4260,2100,600,stage10/runs/run_jTnQE58C/results/empirical_claim_audit.json,1,30459,220117,552678,EXPORT_PASS
+Fig05_Reserve_Tradeoff,4260,2100,600,stage05/runs/run_5OASvX5h/results/normal_operation_results.csv,28,26079,318150,470528,EXPORT_PASS
+Fig06_Outage_Continuity,4260,2160,600,stage07b/runs/run_9HHls2HY/results/integrated_outage_branches.csv,9,15385,198897,490856,EXPORT_PASS
+Fig07_CCR_Control,4260,2340,600,Conceptual control logic; Stages 07–08,0,20941,281322,487276,EXPORT_PASS
+Fig08_CCR_Network,4260,2400,600,Stage 08 reference network configuration,0,23763,268787,469026,EXPORT_PASS
+Fig09_Hardware_Matrix,4260,2100,600,stage10/runs/run_jTnQE58C/results/recomputed_hardware_summary.csv,18,18313,307431,966024,EXPORT_PASS
+Fig10_Fresh_Network_Validation,4260,3840,600,stage10/runs/run_jTnQE58C/results/fresh_validation_summary.csv,9,17930,362909,969632,EXPORT_PASS

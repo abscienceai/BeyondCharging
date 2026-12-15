@@ -1,0 +1,41 @@
+{
+  "capacity_kwh": 100,
+  "initial_energy_kwh": 80,
+  "physical_floor_kwh": 20,
+  "protected_total_floors_kwh": [
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "charge_ac_kw": 60,
+  "discharge_ac_kw": 120,
+  "eta_charge": 0.95,
+  "eta_discharge": 0.95,
+  "grid_levels_kw": [
+    60,
+    120
+  ],
+  "recharge_rules": [
+    "ALL_HEADROOM",
+    "HALF_UNOBSERVED",
+    "NO_UNOBSERVED",
+    "BOTH_CONNECTORS_ONLY"
+  ],
+  "time_step_seconds": 60,
+  "flat_tariff_eur_per_kwh": 0.25,
+  "illustrative_tou_tariff": {
+    "00:00-07:00": 0.15,
+    "07:00-17:00": 0.25,
+    "17:00-22:00": 0.4,
+    "22:00-24:00": 0.25
+  },
+  "wear_proxy_eur_per_internal_kwh": 0.05,
+  "terminal_restoration_price": 0.25,
+  "actual_tariff_data_used": false,
+  "tariff_optimized_dispatch": false,
+  "readiness_scope": "Separate hypothetical outage at each minute start"
+}

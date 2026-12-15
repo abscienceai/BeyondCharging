@@ -1,0 +1,22 @@
+{
+  "stage": "STAGE_11",
+  "source_checksums_passed": 9,
+  "stage10_verified": true,
+  "figure_count": 10,
+  "table_count": 2,
+  "visual_items": 12,
+  "formats": {
+    "pdf": 10,
+    "png": 10,
+    "tiff": 10
+  },
+  "raster_dpi": 600,
+  "numerical_figure_data_files": 7,
+  "conceptual_figures": 3,
+  "figure_captions": 10,
+  "manually_invented_numerical_data": false,
+  "automated_export_checks": "PASS",
+  "manual_visual_review": "PENDING",
+  "real_city_validation": false,
+  "status": "PUBLICATION_FIGURE_DRAFTS_COMPLETE"
+}

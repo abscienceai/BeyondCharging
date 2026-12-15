@@ -1,0 +1,4 @@
+pattern,fault,deadline_min,branches,jobs,optimal_cases,nonoptimal_cases,offline_feasible,offline_upper,solver_bound_gap,network_admit_completed,best_fixed_policy,best_fixed_completed,per_case_hindsight_best,network_fraction_of_upper_pct,best_fixed_fraction_of_upper_pct,scope
+HOTSPOT,NOMINAL,30,256,6144,222,34,3635,3703,68,2733,NETWORK_SMALL_FIRST,2779,2844,73.80502295436133,75.04725897920605,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,PHASED_DERATE,30,256,6144,256,0,3279,3279,0,2384,NETWORK_POWER_MARGIN,2448,2543,72.70509301616346,74.65690759377858,Relaxed offline comparison; not a deployable real-time optimum
+HOTSPOT,ACCESS_LOSS,30,256,6144,256,0,2961,2961,0,2127,NETWORK_SMALL_FIRST,2173,2231,71.8338399189463,73.38736913204998,Relaxed offline comparison; not a deployable real-time optimum

@@ -1,0 +1,20 @@
+{
+  "stage": "STAGE_05",
+  "created_utc": "2026-12-13T21:38:32.983178+00:00",
+  "status": "NORMAL_OPERATION_SENSITIVITY_COMPLETE",
+  "regressions_passed": 12,
+  "runs": 116,
+  "storage_runs": 112,
+  "simulation_steps": 1169280,
+  "monotonicity_tests": 360,
+  "max_step_balance_error_kwh": 1.3667886267221263e-14,
+  "max_full_balance_error_kwh": 6.942002528376179e-12,
+  "reference_sessions": 179,
+  "readiness_target_vehicle_kwh": 20,
+  "readiness_duration_min": 15,
+  "readiness_conditioned_on_reference_eligible_sessions": true,
+  "missing_load_imputed": false,
+  "unknown_headroom_sensitivity": true,
+  "tariffs": "ILLUSTRATIVE_NOT_MARKET_DATA",
+  "actual_emergency_performance_validated": false
+}

@@ -1,0 +1,23 @@
+{
+  "policies": [
+    "GREEDY",
+    "ADMIT_ONLY",
+    "CCR_GUARD_1",
+    "CCR_GUARD_2"
+  ],
+  "guards": {
+    "GREEDY": 0,
+    "ADMIT_ONLY": 0,
+    "CCR_GUARD_1": 1,
+    "CCR_GUARD_2": 2
+  },
+  "normal_prestate": "frozen Stage 05",
+  "recovery_minutes": 120,
+  "recovery_targets_kwh": [
+    50,
+    80
+  ],
+  "guard_rule": "Fixed next-service buffer in AC kWh; no future arrivals or outage duration used by dispatch",
+  "critical_service": "Uniform AC target; dedicated compatible path assumed",
+  "policy_selected": false
+}

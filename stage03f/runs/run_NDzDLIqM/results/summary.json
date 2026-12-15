@@ -1,0 +1,45 @@
+{
+  "stage": "STAGE_03F",
+  "created_utc": "2026-12-13T21:04:57.057446+00:00",
+  "original_test_first_windows": 437,
+  "supported_analysis_sessions": 435,
+  "unsupported_sessions": 2,
+  "cohort_by_connector": {
+    "CCS1": 260,
+    "CCS2": 175
+  },
+  "input_power_support_kw": [
+    1.9938,
+    162.6765
+  ],
+  "infrastructure_scenarios": 194,
+  "energy_thresholds_kwh": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "models": [
+    "M0_CONSTANT_EFFICIENCY",
+    "M1_AFFINE_LOSS"
+  ],
+  "scenario_model_threshold_combinations": 1940,
+  "individual_session_evaluations": 843900,
+  "independent_inverse_tests": 1952,
+  "max_inverse_error_kwh": 7.105427357601002e-15,
+  "anchored_response_monotonicity_tests": 870,
+  "scenario_monotonicity_tests": 5600,
+  "negative_controls": "PASS",
+  "max_energy_balance_error_kwh": 0.0,
+  "max_model_disagreement_percent": 1.3793103448275863,
+  "empirical_replay": true,
+  "prospective_forecasting": false,
+  "actual_emergency_measurements": false,
+  "dynamic_charger_validation": false,
+  "model_scope": "15-minute average system-level anchored sensitivity",
+  "battery_architecture": "AC-coupled storage with assumed inverter efficiency",
+  "battery_efficiency": 0.95,
+  "independent_final_test": false,
+  "status": "RESERVE_STRESS_TEST_COMPLETE"
+}

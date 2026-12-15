@@ -1,0 +1,27 @@
+{
+  "status": "POWER_ELECTRONICS_SENSITIVITY_COMPLETE",
+  "reference_service_profiles": 10,
+  "factorial_configurations": 64800,
+  "simulated_steps": 1944000,
+  "analytical_tests": 16,
+  "matched_monotonicity_checks": 320760,
+  "matched_monotonicity_violations": 0,
+  "hardware_group_summaries": 1350,
+  "design_examples": 16,
+  "inverter_sizing_cases": 180,
+  "module_design_cases": 45,
+  "service_completed_cases": 23868,
+  "joint_service_completed_cases": 23868,
+  "failure_classification": {
+    "NONE": 23868,
+    "POWER_ONLY": 19872,
+    "POWER_AND_ENERGY": 15552,
+    "ENERGY_ONLY": 5508
+  },
+  "max_energy_balance_error_kwh": 1.0658141036401503e-13,
+  "max_current_limit_ratio": 1.0000000000000002,
+  "physical_constraint_violations": 0,
+  "original_research_modified": false,
+  "hardware_validated": false,
+  "scope": "Deterministic engineering sensitivity under illustrative operating constraints. Configuration fractions are not empirical service probabilities."
+}

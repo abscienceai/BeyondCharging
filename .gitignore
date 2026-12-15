@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+*.pem
+*.key
+*.zip
+raw/
+.DS_Store

@@ -1,0 +1,4 @@
+ccs,sessions,ac_energy_kwh,measured_vehicle_energy_kwh,energy_weighted_efficiency,scope
+CCS1,1129,42136.02852500001,36142.10504999999,0.8577482576118031,observed_within_session_intervals
+CCS2,749,27419.20814999999,23738.53855,0.8657630964444905,observed_within_session_intervals
+ALL,1878,69555.236675,59880.643599999996,0.8609077685954118,observed_within_session_intervals

@@ -1,0 +1,11 @@
+target_kwh,quantile,configurations,exact_completed,shortfall_le_0p1_kwh,shortfall_le_1_kwh,shortfall_le_5pct,exact_pct,tolerance_0p1_pct,tolerance_1_pct,tolerance_5pct_pct,scope
+10,P50,6480,6264,6336,6480,6480,96.66666666666667,97.77777777777777,100.0,100.0,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+10,P95,6480,6264,6264,6408,6336,96.66666666666667,96.66666666666667,98.88888888888889,97.77777777777777,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+15,P50,6480,3402,3456,3618,3618,52.5,53.333333333333336,55.833333333333336,55.833333333333336,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+15,P95,6480,3186,3186,3618,3510,49.166666666666664,49.166666666666664,55.833333333333336,54.166666666666664,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+20,P50,6480,2160,2214,2430,2430,33.333333333333336,34.166666666666664,37.5,37.5,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+20,P95,6480,1296,1476,2430,2430,20.0,22.77777777777778,37.5,37.5,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+25,P50,6480,532,724,780,780,8.209876543209877,11.17283950617284,12.037037037037036,12.037037037037036,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+25,P95,6480,476,532,752,780,7.345679012345679,8.209876543209877,11.604938271604938,12.037037037037036,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+30,P50,6480,144,144,164,212,2.2222222222222223,2.2222222222222223,2.5308641975308643,3.271604938271605,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"
+30,P95,6480,144,144,164,164,2.2222222222222223,2.2222222222222223,2.5308641975308643,2.5308641975308643,"Deterministic configuration fractions; tolerances are illustrative, not mission standards"

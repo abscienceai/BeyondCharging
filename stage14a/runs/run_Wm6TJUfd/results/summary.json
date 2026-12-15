@@ -1,0 +1,14 @@
+{
+  "stage": "14A",
+  "status": "EXTENDED_ANALYSIS_COMPLETE",
+  "completed": {
+    "EMPIRICAL_STRATIFICATION": 29,
+    "CONSISTENT_RESERVE_QUANTILES": 10,
+    "FRESH_PAIRED_UNCERTAINTY": 72,
+    "SPATIAL_PAIRED_UNCERTAINTY": 9
+  },
+  "errors": {},
+  "bootstrap_resamples": 10000,
+  "scope": "One observed station; conditional uncertainty, no field validation; no model refitting",
+  "new_network_optimizer_experiments": false
+}

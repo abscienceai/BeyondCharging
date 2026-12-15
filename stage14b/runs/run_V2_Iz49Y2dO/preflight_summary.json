@@ -1,0 +1,14 @@
+{
+  "status": "STRUCTURAL_ENGINE_PREFLIGHT_PASS",
+  "structural_extensions": 4,
+  "original_policy_regressions": 36,
+  "advanced_policy_tests": 36,
+  "travel_energy_tests": 12,
+  "non_engine_source_equivalence": "PASS",
+  "original_network_unchanged": true,
+  "previous_script_unchanged": true,
+  "original_network_sha256": "e18fe7c2c2ef30ff7c7875bb143187e3abde0d6e6d501fb3e893c232c328aa55",
+  "previous_script_sha256": "e30e003b586fc3f07a6960c92aafab525780e37c76fcfcf62ed42594b9c778df",
+  "patched_script_sha256": "4ca3cbb5447e43fc0404eb489848d43faf448e75e876e4eea4fe80ddaf2620c2",
+  "extended_network_sha256": "dfbfc27dc2fc65951fe4f8b3870e87901554d598662b5a46cb134189178b363d"
+}

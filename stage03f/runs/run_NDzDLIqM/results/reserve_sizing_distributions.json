@@ -1,0 +1,1122 @@
+[
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 10,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 10.526315789473685,
+      "p05": 11.022799486851683,
+      "p25": 11.565162595767973,
+      "median": 11.9218406021327,
+      "mean": 11.960701151362327,
+      "p75": 12.230637346923,
+      "p95": 12.751805863062293,
+      "maximum": 18.899940130136425
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 40.0,
+      "p05": 41.886638050036396,
+      "p25": 43.94761786391829,
+      "median": 45.30299428810426,
+      "mean": 45.45066437517685,
+      "p75": 46.476421918307395,
+      "p95": 48.45686227963671,
+      "maximum": 71.81977249451842
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 10,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.010751478639582993,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 3.1104664459258995
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.04085561883041537,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 11.819772494518418
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 10,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 10,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 15,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 16.313168112590255,
+      "p05": 16.859969595615933,
+      "p25": 17.519574941898444,
+      "median": 17.94299704832617,
+      "mean": 17.969024159516415,
+      "p75": 18.3043713887088,
+      "p95": 18.781618156930527,
+      "maximum": 24.918870070231996
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 61.990038827842966,
+      "p05": 64.06788446334055,
+      "p25": 66.57438477921409,
+      "median": 68.18338878363944,
+      "mean": 68.28229180616238,
+      "p75": 69.55661127709344,
+      "p95": 71.370148996336,
+      "maximum": 94.69170626688158
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 15,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.5236944283797279,
+      "p05": 1.0704959114054056,
+      "p25": 1.7301012576879173,
+      "median": 2.1535233641156433,
+      "mean": 2.1795504753058874,
+      "p75": 2.5148977044982743,
+      "p95": 2.992144472720001,
+      "maximum": 9.129396386021469
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 1.990038827842966,
+      "p05": 4.067884463340541,
+      "p25": 6.5743847792140855,
+      "median": 8.183388783639444,
+      "mean": 8.28229180616237,
+      "p75": 9.556611277093442,
+      "p95": 11.370148996336004,
+      "maximum": 34.69170626688158
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 15,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 15,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 20,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 22.332098052685822,
+      "p05": 22.710509816238726,
+      "p25": 23.383953916433544,
+      "median": 23.858015207406893,
+      "mean": 23.86923905358928,
+      "p75": 24.29497075997029,
+      "p95": 24.751187064121332,
+      "maximum": 30.937800010327564
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 84.86197260020612,
+      "p05": 86.29993730170715,
+      "p25": 88.85902488244747,
+      "median": 90.66045778814619,
+      "mean": 90.70310840363926,
+      "p75": 92.32088888788711,
+      "p95": 94.05451084366105,
+      "maximum": 117.56364003924473
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 20,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 6.542624368475294,
+      "p05": 6.921036132028197,
+      "p25": 7.594480232223018,
+      "median": 8.068541523196366,
+      "mean": 8.079765369378753,
+      "p75": 8.505497075759767,
+      "p95": 8.961713379910805,
+      "maximum": 15.148326326117035
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 24.861972600206116,
+      "p05": 26.299937301707146,
+      "p25": 28.859024882447464,
+      "median": 30.66045778814619,
+      "mean": 30.70310840363926,
+      "p75": 32.32088888788711,
+      "p95": 34.054510843661056,
+      "maximum": 57.56364003924473
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 20,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 20,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 25,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 28.351027992781386,
+      "p05": 28.475643031315958,
+      "p25": 29.20854853690447,
+      "median": 29.779544363339856,
+      "mean": 29.777217088299757,
+      "p75": 30.262870013288737,
+      "p95": 30.64534078497062,
+      "maximum": 36.95672995042313
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 107.73390637256927,
+      "p05": 108.20744351900063,
+      "p25": 110.99248444023698,
+      "median": 113.16226858069145,
+      "mean": 113.15342493553906,
+      "p75": 114.9989060504972,
+      "p95": 116.45229498288835,
+      "maximum": 140.4355738116079
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 25,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 12.56155430857086,
+      "p05": 12.68616934710543,
+      "p25": 13.419074852693942,
+      "median": 13.990070679129328,
+      "mean": 13.98774340408923,
+      "p75": 14.473396329078211,
+      "p95": 14.855867100760092,
+      "maximum": 21.167256266212604
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 47.733906372569265,
+      "p05": 48.207443519000634,
+      "p25": 50.99248444023698,
+      "median": 53.162268580691446,
+      "mean": 53.15342493553907,
+      "p75": 54.9989060504972,
+      "p95": 56.45229498288835,
+      "maximum": 80.4355738116079
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 25,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.05782561916131267,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 5.377782582002078
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.21973735281298812,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 20.435573811607895
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 25,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 30,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 34.36995793287695,
+      "p05": 34.42699224530137,
+      "p25": 34.94779833002384,
+      "median": 35.28769831475659,
+      "mean": 35.34186965116736,
+      "p75": 35.81898324018104,
+      "p95": 36.19798426841863,
+      "maximum": 36.45615299372879
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 130.60584014493242,
+      "p05": 130.82257053214522,
+      "p25": 132.80163365409058,
+      "median": 134.09325359607504,
+      "mean": 134.29910467443594,
+      "p75": 136.11213631268794,
+      "p95": 137.55234021999075,
+      "maximum": 138.53338137616942
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 30,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 18.580484248666426,
+      "p05": 18.637518561090847,
+      "p25": 19.15832464581331,
+      "median": 19.498224630546066,
+      "mean": 19.55239596695683,
+      "p75": 20.02950955597051,
+      "p95": 20.4085105842081,
+      "maximum": 20.66667930951827
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 70.60584014493242,
+      "p05": 70.8225705321452,
+      "p25": 72.80163365409058,
+      "median": 74.09325359607504,
+      "mean": 74.29910467443595,
+      "p75": 76.11213631268794,
+      "p95": 77.55234021999077,
+      "maximum": 78.53338137616942
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 30,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 2.791010564455899,
+      "p05": 2.8480448768803175,
+      "p25": 3.368850961602784,
+      "median": 3.708750946335538,
+      "mean": 3.762922282746302,
+      "p75": 4.240035871759984,
+      "p95": 4.61903689999757,
+      "maximum": 4.877205625307742
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 10.605840144932415,
+      "p05": 10.822570532145207,
+      "p25": 12.80163365409058,
+      "median": 14.093253596075044,
+      "mean": 14.299104674435947,
+      "p75": 16.112136312687937,
+      "p95": 17.552340219990764,
+      "maximum": 18.533381376169416
+    }
+  },
+  {
+    "model": "M0_CONSTANT_EFFICIENCY",
+    "target_dc_kwh": 30,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 10,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 10.674130419795322,
+      "p05": 11.307191377919018,
+      "p25": 11.708989925144547,
+      "median": 12.062364484878398,
+      "mean": 12.119321259654642,
+      "p75": 12.381732722747746,
+      "p95": 12.943220963002755,
+      "maximum": 19.214608183650853
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 40.56169559522222,
+      "p05": 42.967327236092274,
+      "p25": 44.49416171554927,
+      "median": 45.83698504253791,
+      "mean": 46.05342078668764,
+      "p75": 47.050584346441426,
+      "p95": 49.184239659410466,
+      "maximum": 73.01551109787324
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 10,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.012293957581359222,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 3.4251344994403277
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.04671703880916504,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 13.015511097873244
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 10,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 10,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 387,
+    "minimum_usable_battery_kwh": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 387,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 15,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 16.613304681502274,
+      "p05": 17.138683686075236,
+      "p25": 17.630824541889815,
+      "median": 18.058281928127958,
+      "mean": 18.10386296425799,
+      "p75": 18.43975060657781,
+      "p95": 18.91290408345595,
+      "maximum": 25.15378244535781
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 63.13055778970865,
+      "p05": 65.1269980070859,
+      "p25": 66.9971332591813,
+      "median": 68.62147132688624,
+      "mean": 68.79467926418035,
+      "p75": 70.07105230499567,
+      "p95": 71.8690355171326,
+      "maximum": 95.58437329235967
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 15,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.8238309972917491,
+      "p05": 1.34921000186471,
+      "p25": 1.8413508576792879,
+      "median": 2.268808243917431,
+      "mean": 2.314389280047462,
+      "p75": 2.6502769223672837,
+      "p95": 3.1234303992454215,
+      "maximum": 9.364308761147283
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 3.1305577897086465,
+      "p05": 5.126998007085898,
+      "p25": 6.997133259181293,
+      "median": 8.621471326886237,
+      "mean": 8.794679264180356,
+      "p75": 10.071052304995678,
+      "p95": 11.869035517132602,
+      "maximum": 35.58437329235967
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 15,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 15,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 270,
+    "minimum_usable_battery_kwh": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 270,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 20,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 22.552478943209234,
+      "p05": 22.906624178083362,
+      "p25": 23.496028168514787,
+      "median": 23.962683633796765,
+      "mean": 23.971405542930153,
+      "p75": 24.3834049481903,
+      "p95": 24.807530382779383,
+      "maximum": 31.09295670706477
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 85.69941998419509,
+      "p05": 87.04517187671678,
+      "p25": 89.28490704035619,
+      "median": 91.0581978084277,
+      "mean": 91.09134106313458,
+      "p75": 92.65693880312313,
+      "p95": 94.26861545456165,
+      "maximum": 118.15323548684611
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 20,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 6.7630052589987075,
+      "p05": 7.1171504938728365,
+      "p25": 7.706554484304259,
+      "median": 8.173209949586239,
+      "mean": 8.181931858719626,
+      "p75": 8.593931263979773,
+      "p95": 9.018056698568857,
+      "maximum": 15.303483022854241
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 25.69941998419509,
+      "p05": 27.04517187671678,
+      "p25": 29.28490704035618,
+      "median": 31.058197808427707,
+      "mean": 31.091341063134575,
+      "p75": 32.65693880312313,
+      "p95": 34.268615454561655,
+      "maximum": 58.153235486846114
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 20,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 20,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 179,
+    "minimum_usable_battery_kwh": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 179,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 25,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 28.49165320491619,
+      "p05": 28.621396638586248,
+      "p25": 29.35323862238358,
+      "median": 29.808166098858862,
+      "mean": 29.86219170385398,
+      "p75": 30.320517204587603,
+      "p95": 30.66588903795066,
+      "maximum": 37.032130968771725
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 108.26828217868152,
+      "p05": 108.76130722662774,
+      "p25": 111.54230676505759,
+      "median": 113.27103117566367,
+      "mean": 113.4763284746451,
+      "p75": 115.21796537743289,
+      "p95": 116.53037834421251,
+      "maximum": 140.72209768133254
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 25,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 12.702179520705663,
+      "p05": 12.831922954375722,
+      "p25": 13.563764938173051,
+      "median": 14.018692414648333,
+      "mean": 14.07271801964345,
+      "p75": 14.531043520377077,
+      "p95": 14.876415353740134,
+      "maximum": 21.242657284561197
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 48.26828217868152,
+      "p05": 48.76130722662774,
+      "p25": 51.54230676505759,
+      "median": 53.271031175663666,
+      "mean": 53.476328474645115,
+      "p75": 55.21796537743289,
+      "p95": 56.53037834421251,
+      "maximum": 80.72209768133254
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 25,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.05863638279946956,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 5.453183600350669
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.22281825463798433,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 20.722097681332542
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 25,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 93,
+    "minimum_usable_battery_kwh": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 93,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 30,
+    "grid_kw": 0,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 34.43082746662314,
+      "p05": 34.5146849887077,
+      "p25": 35.022057056874075,
+      "median": 35.33201056966931,
+      "mean": 35.393127777203055,
+      "p75": 35.86512190012885,
+      "p95": 36.21905890887603,
+      "maximum": 36.499237011194325
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 130.83714437316794,
+      "p05": 131.15580295708926,
+      "p25": 133.0838168161215,
+      "median": 134.26164016474337,
+      "mean": 134.4938855533716,
+      "p75": 136.2874632204896,
+      "p95": 137.6324238537289,
+      "maximum": 138.69710064253843
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 30,
+    "grid_kw": 60,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 18.64135378241262,
+      "p05": 18.725211304497172,
+      "p25": 19.232583372663548,
+      "median": 19.542536885458784,
+      "mean": 19.603654092992524,
+      "p75": 20.07564821591832,
+      "p95": 20.4295852246655,
+      "maximum": 20.709763326983797
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 70.83714437316794,
+      "p05": 71.15580295708925,
+      "p25": 73.08381681612148,
+      "median": 74.26164016474337,
+      "mean": 74.4938855533716,
+      "p75": 76.28746322048961,
+      "p95": 77.63242385372891,
+      "maximum": 78.69710064253843
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 30,
+    "grid_kw": 120,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 2.851880098202091,
+      "p05": 2.9357376202866448,
+      "p25": 3.4431096884530223,
+      "median": 3.753063201248255,
+      "mean": 3.814180408781999,
+      "p75": 4.286174531707793,
+      "p95": 4.640111540454977,
+      "maximum": 4.920289642773271
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 10.837144373167945,
+      "p05": 11.15580295708925,
+      "p25": 13.083816816121484,
+      "median": 14.261640164743369,
+      "mean": 14.493885553371596,
+      "p75": 16.287463220489613,
+      "p95": 17.63242385372891,
+      "maximum": 18.69710064253843
+    }
+  },
+  {
+    "model": "M1_AFFINE_LOSS",
+    "target_dc_kwh": 30,
+    "grid_kw": 172.5,
+    "observed_baseline_eligible": 47,
+    "minimum_usable_battery_kwh": {
+      "n": 47,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    "minimum_inverter_ac_kw": {
+      "n": 47,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "source_sessions": 1878,
+  "observed_15min_sessions": 1620,
+  "insufficient_observation": 258,
+  "median_vehicle_energy_kwh": 17.5035,
+  "vehicle_energy_at_least_20kwh": 644,
+  "sufficiency_pct": 39.75308641975309,
+  "ideal_station_reference_kwh": 43.125,
+  "reference_eligible_sessions": 179,
+  "design_reference_ac_kwh": 23.587159586323544,
+  "minimum_inverter_with_aux_kw": 96.34863834529418,
+  "minimum_internal_energy_with_aux_kwh": 25.354904827708996
+}

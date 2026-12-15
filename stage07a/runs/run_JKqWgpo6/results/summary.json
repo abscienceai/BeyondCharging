@@ -1,0 +1,17 @@
+{
+  "stage": "STAGE_07A",
+  "status": "CCR_POLICY_COMPARISON_COMPLETE",
+  "baseline_regression": 8800,
+  "max_regression_error_kwh": 0.0,
+  "branches": 35200,
+  "paired_comparisons": 26400,
+  "aggregated_cases": 640,
+  "simulation_steps": 7708800,
+  "reference_ac_kwh": 23.587159586323544,
+  "reference_internal_kwh": 24.82858903823531,
+  "minimum_inverter_kw": 94.34863834529418,
+  "max_balance_error_kwh": 4.156675004196586e-13,
+  "admitted_but_incomplete": 0,
+  "actual_emergency_validation": false,
+  "policy_selected": false
+}

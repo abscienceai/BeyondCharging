@@ -1,0 +1,2 @@
+target_vehicle_kwh,equivalent_ac_kwh,duration_h,eta_discharge,auxiliary_kw,minimum_usable_internal_kwh,minimum_inverter_kw
+20,23.587159586323544,0.25,0.95,2.0,25.354904827708996,96.34863834529418

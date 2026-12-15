@@ -1,0 +1,14 @@
+{
+  "status": "EXTENDED_ASSIGNMENT_COMPLETE",
+  "cases": 3072,
+  "frozen_regressions": 9216,
+  "regression_max_error": 0.0,
+  "assignment_runs": 18432,
+  "offline_runs": 3072,
+  "offline_optimal": 3001,
+  "sensitivity_runs": 7680,
+  "max_site_balance_error": 3.836930773104541e-13,
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "scope": "Synthetic arrivals on reused observed traces; offline upper bound relaxes routine and failed-job energy; travel consumption sensitivity uses illustrative rates, not measured vehicle telemetry."
+}
